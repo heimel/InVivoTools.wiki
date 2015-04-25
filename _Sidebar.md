@@ -1,1 +1,1 @@
-[[Folder structure|Developers info]]
+[[Folder structure|Folder structure]]
