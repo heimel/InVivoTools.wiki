@@ -1,4 +1,3 @@
-# Developers info
 ## Folder structure
 The root folder of InVivoTools contains the startup.m which is run by Matlab at start up and sets the necessary paths. Furthermore it contains a large number of folders. 
 *Calibration - Monitor calibrations
