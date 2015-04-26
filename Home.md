@@ -10,4 +10,4 @@ For information on microscopic image analysis, see <https://sites.google.com/sit
 
 Maintainer: Alexander Heimel
 
-Please edit and improve if you can
+*Please edit and improve if you can*
