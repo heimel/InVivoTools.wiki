@@ -1,0 +1,28 @@
+Results of an experimental test record are shown by calling
+
+    results_testrecord( record )
+
+which wraps around the datatype specific functions:
+
+switch record.datatype
+        case {'oi','fp'}
+            results_oitestrecord( record );
+        case 'ec' % spiking data
+            results_ectestrecord( record);
+        case 'lfp'
+             results_lfptestrecord( record );
+        case 'tp' % microscopy
+            results_tptestrecord( record );
+        case 'ls' % linescan
+            results_lstestrecord( record );
+        case 'wc'
+            results_wctestrecord( record );
+    end
+
+The *microscopy results* function `results_tptestrecord` check if the data was an movie, and if so calls
+
+    tpplotraw(record);
+    results_ectestrecord( record );
+
+
+
