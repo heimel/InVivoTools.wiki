@@ -18,8 +18,8 @@ Saves the whole database or the currently open selection to a different MATLAB f
 Sorts the database in ascending order of the first field.
 Selecting and searching
 One of the most useful things of the database control is the possibility to find a record or a selection of records by typing a selection critieria. For this criteria, you can use a number of operators:
-* \= equal
-* \~ case-insensitive equal
+* = equal
+* ~ case-insensitive equal
 * ! unequal
 * < smaller than
 * > larger than
