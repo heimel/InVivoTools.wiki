@@ -2,6 +2,8 @@
 
 The main user interaction with the data is through a set of databases.  For each database a control and a record window are opened. The buttons on the control window may vary depending on the experiment type and host computer, but will always contain the following buttons:
 
+![control_database](https://www.dropbox.com/s/e21hexye7wv2eh9/control_database.png?dl=1)
+
 The function of most buttons is straight forward. Some may require some extra explanation
 #### Load	
 Opens a window to select a database in the MATLAB format to load. It will open the database and create a lock file in the same folder with information of user and host.  Before opening it will check if such a lock file already exists, and in that case offer the choice to replace the lock file or open the database as read-only. Only if you are certain the lock file is a remnant of a crashed session replace it. 
