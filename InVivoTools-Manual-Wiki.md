@@ -1,4 +1,4 @@
-##InVivoTools Developers Wiki
+##InVivoTools Manual Wiki
 
 InVivoTools is a system for journaling, analyzing and retrieving data. The Graph_db provides a flexible way to produce graphs for stored data. 
 
