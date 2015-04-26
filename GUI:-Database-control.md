@@ -42,17 +42,21 @@ The toggle switch on the right hand side of the criteria edit box turns the filt
 
 ### Access to databases
 Temporary access to the the database struct array can be gained, by clicking the Help button in the control window. This will make the global variables global_db and global_record. global_db contains the database, global_record the current record. Note that changes in this database will not automatically enter the open database. Either use 
+
     ud = get(gcf,’userdata’); 
     ud.db = global_db; 
     set(gcf,’userdata’,’ud’);
     control_db_callback(ud.h.current_record);
 or close the database and start a new session with 
+
     control_db( global_db )
 and save the database.
 
 To access the database from a function, use
+
     [testdb, experimental_pc] = expdatabases( type );
     [db,filename] = load_testdb(testdb);
 where type could be `oi`, `ec` or `tp`. To save the database use
+
     [filename,lockfile] = save_db(db, filename)
 Type e.g. `help save_db` for more options.
