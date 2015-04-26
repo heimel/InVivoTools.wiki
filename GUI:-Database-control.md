@@ -29,6 +29,7 @@ One of the most useful things of the database control is the possibility to find
 * () grouping brackets
 
 Some example criteria are:
+
 * mouse=12.10.1.21,test=t0001
 * stim_type=ps,date>2012,reliable=1
 * mouse = 05.01,type=*MD*
@@ -41,11 +42,11 @@ You can also filter for recordnumber, if this is not a field in the database, bu
 The toggle switch on the right hand side of the criteria edit box turns the filtering on and off.
 
 ### Access to databases
-Temporary access to the the database struct array can be gained, by clicking the Help button in the control window. This will make the global variables global_db and global_record. global_db contains the database, global_record the current record. Note that changes in this database will not automatically enter the open database. Either use 
+Temporary access to the the database struct array can be gained, by clicking the Help button in the control window. This will make the global variables `global_db` and `global_record`. `global_db` contains the database, `global_record` the current record. Note that changes in this database will not automatically enter the open database. Either use 
 
-    ud = get(gcf,’userdata’); 
+    ud = get(gcf,'userdata'); 
     ud.db = global_db; 
-    set(gcf,’userdata’,’ud’);
+    set(gcf,'userdata','ud');
     control_db_callback(ud.h.current_record);
 or close the database and start a new session with 
 
