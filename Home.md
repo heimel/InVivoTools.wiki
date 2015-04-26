@@ -12,4 +12,4 @@ For help on development also check out the wiki at <https://github.com/heimel/In
 
 Maintainer: Alexander Heimel
 
-![](https://drive.google.com/file/d/0B61ERNf4pXsSdGJZMjdVSTJqeXM/view?usp=sharing)
+![](https://drive.google.com/file/d/0B61ERNf4pXsSdGJZMjdVSTJqeXM/preview)
