@@ -11,3 +11,4 @@ For information on microscopic image analysis, see <https://sites.google.com/sit
 For help on development also check out the wiki at <https://github.com/heimel/InVivoTools/wiki>
 
 Maintainer: Alexander Heimel
+
