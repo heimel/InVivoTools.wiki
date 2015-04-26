@@ -30,9 +30,9 @@ If the data was a z-stack instead, calls are made to the functions
 
 and
 
-   show_table( record.measures );
+    show_table( record.measures );
 
-The functions `results_ectestrecord( record ), results_lfptestrecord( record ), results_tptestrecord( record )` get the results from `record.measures`. `results_oitestrecord( record )` directly uses results fields in the test record.
+The functions `results_ectestrecord`, `results_lfptestrecord`, `results_tptestrecord` get the results from `record.measures`. `results_oitestrecord( record )` directly uses results fields in the test record.
 
 
 
