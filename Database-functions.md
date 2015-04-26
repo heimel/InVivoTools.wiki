@@ -1,4 +1,4 @@
-The description of all data is organized by experiment, datatype and acquition computer. For access via the gui check out the main manual. In these section mainly the matlab functions interacting with the data are described.
+The description of all data is organized by experiment, datatype and acquition computer. For access via the gui check out the main manual. In these section mainly the matlab functions interacting with the data are described. For detailed descriptions of input and output arguments, check the help in Matlab. 
 
 To **load a database**, use
 
@@ -13,10 +13,21 @@ where `datatype` is one of the 4 main datatypes with different record structures
 and `hostname` is one of the acquistion computers, e.g. jander, daneel or wall-e. 
 Loading a database with `load_testdb` does not lock a database, and ignores an existing file lock.
 
-Save **save a database**, use
+###Generic database functions
+
+To **save a database**, use
 
     [filename,lockfile] = save_db(db, filename, suggest, lockfile)
 
+To **open a database**, use
+
+    [db,filename,perm,lockfile] = open_db( filename, loadpath, filter)
+
+This loads the database into `db` but also creates a lock-file to indicate that the database is opened.
+
+To **find records** by selection, use
+
+    ind = find_record(db,crit)    
 
 
 
