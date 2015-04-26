@@ -32,6 +32,11 @@ and
 
    show_table( record.measures );
 
+The functions `results_ectestrecord( record ), results_lfptestrecord( record ), results_tptestrecord( record )` get the results from `record.measures`. `results_oitestrecord( record )` directly uses results fields in the test record.
+
+
+
+
 
 
 
