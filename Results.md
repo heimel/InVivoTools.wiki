@@ -19,10 +19,22 @@ switch record.datatype
             results_wctestrecord( record );
     end
 
-The *microscopy results* function `results_tptestrecord` check if the data was an movie, and if so calls
+The microscopy results function `results_tptestrecord` check if the data is a movie, and if so calls
 
-    tpplotraw(record);
+    tpplotraw( record );
     results_ectestrecord( record );
+
+If the data was a z-stack instead, calls are made to the functions
+
+    tp_show_intensities(record);
+
+and
+
+   show_table( record.measures );
+
+
+
+
 
 
 
