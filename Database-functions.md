@@ -10,7 +10,14 @@ where `datatype` is one of the 4 main datatypes with different record structures
 * 'wc' - webcam data
 * 'oi' - intrinsic signal, flavoprotein and gcamp wide field imaging
 
-and `hostname` is one of the acquistion computers, e.g. jander, daneel or wall-e.
+and `hostname` is one of the acquistion computers, e.g. jander, daneel or wall-e. 
+Loading a database with `load_testdb` does not lock a database, and ignores an existing file lock.
+
+Save **save a database**, use
+
+    [filename,lockfile] = save_db(db, filename, suggest, lockfile)
+
+
 
 
 
