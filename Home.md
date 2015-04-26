@@ -12,4 +12,4 @@ For help on development also check out the wiki at <https://github.com/heimel/In
 
 Maintainer: Alexander Heimel
 
-![](https://www.dropbox.com/s/e21hexye7wv2eh9/control_database.png?dl=0)
+![](https://www.dropbox.com/s/e21hexye7wv2eh9/control_database.png?dl=1)
