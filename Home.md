@@ -4,6 +4,14 @@ InVivoTools is a system for journaling, analyzing and retrieving data. The Graph
 
 This manual can be found at: <https://github.com/heimel/InVivoTools/wiki>
 
+*Chapter 1* describes 
+
+*Chapter 2* 
+
+*Chapter 3* explains how to made figure using `graph_db`
+
+*Chapter 4* gives information about the functions and software internals for developing and adding to InVivoTools.
+
 For information on showing visual stimuli check out the manual on the NewStim package (forked from the Van Hooser lab tools) that is included with InVivoTools <http://csflab.nin.knaw.nl/protocols/manual-newstim-and-runexperiment>
 
 For information on microscopic image analysis, see <http://csflab.nin.knaw.nl/protocols/puncta-analysis-using-matlab>
