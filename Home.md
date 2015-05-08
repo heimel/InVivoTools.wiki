@@ -6,7 +6,7 @@ This manual can be found at: <https://github.com/heimel/InVivoTools/wiki>
 
 *Chapter 1* describes the installation of InVivoTools. 
 
-*Chapter 2* 
+*Chapter 2* covers the use of database control gui and the databases that are part of InVivoTools.
 
 *Chapter 3* explains how to made figure using Graph_db.
 
