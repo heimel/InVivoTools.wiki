@@ -4,11 +4,11 @@ InVivoTools is a system for journaling, analyzing and retrieving data. The Graph
 
 This manual can be found at: <https://github.com/heimel/InVivoTools/wiki>
 
-*Chapter 1* describes 
+*Chapter 1* describes the installation of InVivoTools. 
 
 *Chapter 2* 
 
-*Chapter 3* explains how to made figure using `graph_db`
+*Chapter 3* explains how to made figure using Graph_db.
 
 *Chapter 4* gives information about the functions and software internals for developing and adding to InVivoTools.
 
