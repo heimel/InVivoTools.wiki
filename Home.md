@@ -12,9 +12,9 @@ This manual can be found at: <https://github.com/heimel/InVivoTools/wiki>
 
 *Chapter 4* gives information about the functions and software internals for developing and adding to InVivoTools.
 
-For information on showing visual stimuli check out the manual on the NewStim package (forked from the Van Hooser lab tools) that is included with InVivoTools <http://csflab.nin.knaw.nl/protocols/manual-newstim-and-runexperiment>
+Showing visual stimuli with the NewStim package (forked from the Van Hooser lab tools) that is included with InVivoTools is covered in <http://csflab.nin.knaw.nl/protocols/manual-newstim-and-runexperiment>
 
-For information on microscopic image analysis, see <http://csflab.nin.knaw.nl/protocols/puncta-analysis-using-matlab>
+For more information on microscopic image analysis, see <http://csflab.nin.knaw.nl/protocols/puncta-analysis-using-matlab>
 
 Maintainer: Alexander Heimel
 
